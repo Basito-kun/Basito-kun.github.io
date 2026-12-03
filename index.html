@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdulbasit Abubakar – Front-End Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f1f9;--surface:#fff;--ink:#1f0b24;--muted:#5f4a66;--line:#e3d0e6;--accent:#800080;--yellow:#d000d0;--stripe:#1f0b24;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#170a1c;--surface:#240f2c;--ink:#f6e9f8;--muted:#c3a9cb;--line:#4a2a56;--accent:#f27af2;--yellow:#d000d0;--stripe:#f6e9f8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#170a1c;--surface:#240f2c;--ink:#f6e9f8;--muted:#c3a9cb;--line:#4a2a56;--accent:#f27af2;--yellow:#d000d0;--stripe:#f6e9f8;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.05;margin:0}
+header.hero{padding:4.5rem 0 3rem}
+.hello{color:var(--muted);margin:0 0 1rem;font-weight:500}
+h1{font-size:clamp(2.6rem,8vw,4.9rem);font-weight:800;letter-spacing:-.03em;max-width:12ch}
+.role{font:700 clamp(1.2rem,3vw,1.7rem)/1.2 "Bricolage Grotesque",sans-serif;margin:1.25rem 0 1rem;color:var(--accent)}
+.lede{max-width:40rem;color:var(--muted);margin:0 0 1.75rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.8rem 1.3rem;border-radius:.4rem;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.p{background:var(--yellow);border-color:var(--yellow);color:#fff}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.road{height:1.1rem;background:var(--yellow);border-block:.35rem solid var(--stripe);margin:0}
+section{padding:3.5rem 0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;letter-spacing:-.02em;margin-bottom:1.5rem}
+.feature{background:var(--surface);border:1px solid var(--line);border-left:.5rem solid var(--yellow);border-radius:.3rem;padding:1.75rem}
+.feature h3{font-size:1.8rem;margin-bottom:.75rem}
+.feature ul{margin:1rem 0;padding-left:1.1rem;color:var(--muted)}
+.feature li{margin:.35rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1rem 0 0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:99px;padding:.2rem .8rem;font-size:.9rem;background:var(--bg)}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));margin-top:1.25rem}
+.card{border-top:2px solid var(--ink);padding-top:1rem}
+.card h3{font-size:1.3rem;margin-bottom:.5rem}
+.card p{margin:0;color:var(--muted)}
+.skills{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.skills h3{font-size:1.1rem;margin-bottom:.5rem}
+.skills .chips{margin:0}
+.tl{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:3px solid var(--line)}
+.tl li{position:relative;padding-bottom:2rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.5rem - 8px);top:.45rem;width:13px;height:13px;border-radius:50%;background:var(--yellow);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--ink)}
+.tl h3{font-size:1.25rem}
+.when{color:var(--muted);font-size:.95rem;margin:.2rem 0 .5rem}
+.tl p{margin:0;max-width:44rem}
+.two{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.two h3{font-size:1.2rem;margin-bottom:.35rem}
+.two p{margin:.2rem 0 1rem;color:var(--muted)}
+footer{padding:3.5rem 0 4rem;background:#1f0b24;color:#f6e9f8}
+footer h2{color:#f6e9f8}
+footer a{color:#f27af2;font-weight:600}
+footer p{margin:.4rem 0}
+.foot-in{display:flex;flex-wrap:wrap;gap:1rem 3rem;align-items:flex-end;justify-content:space-between}
+.heroGrid{display:grid;gap:2.5rem;align-items:center;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+@media (max-width:52rem){.heroGrid{grid-template-columns:1fr}}
+.road{transform-origin:left;animation:wipe 1s .2s ease-out backwards}
+.win{background:var(--surface);border:2px solid var(--ink);border-radius:.7rem;box-shadow:10px 10px 0 var(--yellow);overflow:hidden;animation:rise .8s .1s backwards}
+.bar{display:flex;gap:.4rem;align-items:center;padding:.6rem .9rem;border-bottom:2px solid var(--ink)}
+.bar i{width:.7rem;height:.7rem;border-radius:50%;background:var(--line);border:1.5px solid var(--ink)}
+.bar span{margin-left:auto;font:.8rem ui-monospace,Menlo,monospace;color:var(--muted)}
+.code{padding:1rem 1.1rem 0;font:.92rem/1.7 ui-monospace,Menlo,Consolas,monospace}
+.code b{color:var(--accent);font-weight:600}
+.code span{display:block;overflow:hidden;white-space:nowrap;max-width:32ch;animation:type 1s steps(26) var(--d) backwards}
+.caret{display:inline-block;width:.6rem;height:1.1em;background:var(--yellow);vertical-align:text-bottom;animation:blink 1s steps(2) infinite}
+.ui{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:1rem 1.1rem 1.2rem}
+.ui div{border-radius:.4rem;min-height:3.4rem;border:2px solid var(--ink);background:var(--surface);animation:pop .5s var(--d) backwards}
+.ui .nav{grid-column:1/-1;min-height:1.6rem;background:var(--ink)}
+.ui .big{grid-column:1/-1;min-height:5rem;background:var(--yellow)}
+@keyframes type{from{max-width:0}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes wipe{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap heroGrid"><div class="copy">
+<p class="hello">Hi, I’m</p>
+<h1>Abdulbasit Abubakar</h1>
+<p class="role">Front-end engineer based in Lagos, Nigeria</p>
+<p class="lede">I build responsive, user-centred web apps with React and Next.js. I care about clear interfaces, fast pages, and fixing what’s broken, and I want to build digital tools that work well for African communities.</p>
+<div class="btns"><a class="btn p" href="mailto:abdulbasit.oa7@gmail.com">Email me</a><a class="btn" href="#projects">See my work</a><a class="btn" href="https://github.com/Basito-kun">GitHub</a><a class="btn" href="https://www.linkedin.com/in/abdulbasit-abubakar-186914205/">LinkedIn</a></div></div>
+<div class="stage" aria-hidden="true"><div class="win"><div class="bar"><i></i><i></i><i></i><span>portfolio.jsx</span></div>
+<div class="code"><span style="--d:.9s"><b>const</b> role = "front-end";</span><span style="--d:2s">build(ui).responsive();</span><span style="--d:3.1s">ship(<b>"fast"</b>, <b>"clear"</b>);<i class="caret"></i></span></div>
+<div class="ui"><div class="nav" style="--d:4.2s"></div><div class="big" style="--d:4.5s"></div><div style="--d:4.8s"></div><div style="--d:5s"></div></div></div></div>
+</div></header>
+<div class="road" aria-hidden="true"></div>
+
+<main>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<article class="feature">
+<h3>Holiday Calendar Web App</h3>
+<p>A web app that shows public holidays for the countries you pick, so you can plan around them in one view.</p>
+<ul>
+<li>Multi-country selection, tab navigation and colour-coded events</li>
+<li>Live holiday data pulled from external APIs across regions</li>
+<li>State management that keeps complex interactions and updates smooth</li>
+<li>Built for usability and performance, with clear data presentation</li>
+</ul>
+<ul class="chips"><li>React</li><li>JavaScript</li><li>REST APIs</li><li>CSS</li></ul>
+</article>
+<div class="grid">
+<div class="card"><h3>Currency Converter</h3><p>A React app that converts currencies using live API rates, built during the ALX Front-End programme.</p></div>
+<div class="card"><h3>Custom Unix shell</h3><p>A command-line shell written from scratch in C for the ALX Foundations portfolio.</p></div>
+</div>
+</div></section>
+
+<section id="skills" style="padding-top:0"><div class="wrap">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Languages</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Shell</li><li>C</li></ul></div>
+<div><h3>Frameworks and tools</h3><ul class="chips"><li>React</li><li>Next.js</li><li>Flutter</li><li>Git</li><li>Visual Studio</li><li>PyCharm</li></ul></div>
+<div><h3>Platforms</h3><ul class="chips"><li>Ubuntu</li><li>PowerShell</li><li>Virtual machines</li></ul></div>
+</div>
+</div></section>
+
+<section id="experience" style="padding-top:0"><div class="wrap">
+<h2>Experience</h2>
+<ol class="tl">
+<li><h3>Software Engineering Volunteer, ALX Africa</h3><p class="when">April 2025 to present · Remote, Lagos</p><p>I help ALX learners understand technical concepts and fix coding issues, and I contribute to open-source projects as a representative of ALX and Africa.</p></li>
+<li><h3>Front-End Software Engineering Trainee, ALX Africa</h3><p class="when">Sep 2023 – Jan 2025 · Remote</p><p>Built a Currency Converter and a Holiday Calendar app with React and APIs, and wrote a custom Unix shell in C.</p></li>
+<li><h3>Digital Marketing Intern, Limelight Media</h3><p class="when">Jan 2022 – Jul 2022 · Lagos</p><p>Wrote and edited SEO-optimised content to improve web visibility.</p></li>
+<li><h3>Front-End Trainee, I4G-Zuri Tech</h3><p class="when">Apr 2021 – Jun 2021 · Remote</p><p>Designed and debugged responsive interfaces for client demos.</p></li>
+</ol>
+</div></section>
+
+<section id="background" style="padding-top:0"><div class="wrap two">
+<div>
+<h2>Education</h2>
+<h3>B.Tech (Ed), Building Technology</h3>
+<p>Federal University of Technology, Minna · 2012 – 2018</p>
+<h3>Senior Secondary Certificate, Science</h3>
+<p>May Day College, Iponri, Surulere · 2004 – 2010. Head Boy and captain of the football team that won statewide bronze.</p>
+</div>
+<div>
+<h2>Certifications</h2>
+<h3>Software Engineering – Front-End</h3>
+<p>ALX Africa · 2025</p>
+<h3>Hardware Engineering</h3>
+<p>NIIT · 2021</p>
+</div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap foot-in">
+<div><h2>Let’s talk</h2><p>I’m open to front-end roles.</p></div>
+<div><p><a href="mailto:abdulbasit.oa7@gmail.com">abdulbasit.oa7@gmail.com</a></p><p><a href="tel:+2347069695424">+234 706 969 5424</a></p><p>Surulere, Lagos</p><p><a href="https://github.com/Basito-kun">GitHub</a></p><p><a href="https://www.linkedin.com/in/abdulbasit-abubakar-186914205/">LinkedIn</a></p></div>
+</div></footer>
+</body>
+</html>
